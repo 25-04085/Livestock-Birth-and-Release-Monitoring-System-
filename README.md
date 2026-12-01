@@ -95,8 +95,9 @@ ANI-001  Cow        Brahman            2026-03-15   Active     T-045      North 
 
 **Team 12 – IT-2105**, Batangas State University, Alangilan Campus
 
-- Clark John D. Abarquez
-- _Add the other team members here_
+- Abarquez, Clark John D.
+- Rosete, Dustin Ahron T.
+- Sena, Hendrix D.
 
 ## License
 
